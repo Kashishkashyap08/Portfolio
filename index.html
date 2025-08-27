@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Kashish | Web Developer</title>
+  <style>
+    /* Reset and typography */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f4f6f8; color: #333; line-height: 1.6; }
+    a { color: #0366d6; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* Header */
+    header { background-color: #0366d6; color: white; padding: 2rem 1rem; text-align: center; }
+    header h1 { font-size: 2.5rem; }
+    header p { font-size: 1.2rem; margin-top: 0.5rem; }
+
+    /* Common layout */
+    section { max-width: 800px; margin: 2rem auto; padding: 0 1rem; }
+    h2 { margin-bottom: 0.75rem; color: #0366d6; }
+
+    /* Skills */
+    .skills { display: flex; gap: 1rem; flex-wrap: wrap; list-style-type: none; }
+    .skills li { background-color: #e1e4e8; padding: 0.5rem 1rem; border-radius: 9999px; }
+
+    /* Projects */
+    .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; }
+    .project-card { background-color: white; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); overflow: hidden; }
+    .project-card img { width: 100%; display: block; }
+    .project-content { padding: 1rem; }
+
+    /* Contact */
+    .contact p { margin-bottom: 0.5rem; }
+
+    /* Footer */
+    footer { text-align: center; padding: 1.5rem; background-color: #0366d6; color: white; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Kashish</h1>
+    <p>Web Developer</p>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hi, I'm Kashish—a motivated Web Developer learning HTML, CSS, and JavaScript. I love building responsive and user-friendly websites using clean, modern design principles.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul class="skills">
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JavaScript</li>
+      <li>GitHub</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="project-card">
+        <img src="https://via.placeholder.com/400x250" alt="Portfolio Project">
+        <div class="project-content">
+          <h3>Portfolio Website</h3>
+          <p>A personal website showcasing my latest projects and skills.</p>
+        </div>
+      </div>
+      <div class="project-card">
+        <img src="https://via.placeholder.com/400x250" alt="Restaurant Menu">
+        <div class="project-content">
+          <h3>Responsive Menu</h3>
+          <p>A fully responsive restaurant menu page using pure HTML and CSS.</p>
+        </div>
+      </div>
+      <div class="project-card">
+        <img src="https://via.placeholder.com/400x250" alt="To-do App">
+        <div class="project-content">
+          <h3>To-do App</h3>
+          <p>A simple JavaScript app to effectively manage tasks with add/delete functionality.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="contact">
+      <p>Email: <a href="mailto:your-email@example.com">your-email@example.com</a></p>
+      <p>GitHub: <a href="#">github.com/kashishkashyap08</a></p>
+      <p>LinkedIn: <a href="#">linkedin.com/in/kashish</a></p>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Kashish. All rights reserved.
+  </footer>
+</body>
+          </html>
